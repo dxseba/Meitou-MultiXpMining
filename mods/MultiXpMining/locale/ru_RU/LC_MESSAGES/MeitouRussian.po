@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Extra raw skill ticks per Labouring tick. 0 disables this skill; 1 gives one extra tick. Racial and XP Overhaul modifiers still apply."
+msgstr "Дополнительные сырые клещи навыка на лейбористского клеща. 0 отключает этот навык; 1 дает один дополнительный клещ. До сих пор применяются модификаторы Racial и XP Overhaul."
+
+msgid "Maximum base skill level from this source. Applies only when skill caps are enabled; normal game XP is unchanged."
+msgstr "Предел базового уровня навыка для этого источника. Действует только при включённых ограничениях и не влияет на обычный опыт."
+
+msgid "Mining sources are detected automatically. "
+msgstr "Источники добычи обнаруживаются автоматически. "
+
+msgid "This writes other unconfigured work sources to UnknownSources.ini without granting them extra XP."
+msgstr "Об этом пишут другие ненастроенные источники работы. UnknownSources.ini Не добавляя лишнего XP."
+
+msgid "Loaded rules, active work sources, extra XP ticks and limits in the mod log; one summary per worker every five seconds."
+msgstr "Правила загрузки, активные источники работы, дополнительные клещи XP и ограничения в журнале мод; одно резюме на одного работника каждые пять секунд."
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Extra skill experience for work sources listed in SourceData."
+msgstr "Дополнительный опыт работы с источниками, перечисленными в SourceData."
+
+msgid "Extra XP multiplier"
+msgstr "Множитель дополнительного опыта"
+
+msgid "Multiplies the extra skill ticks of every configured source."
+msgstr "Умножает дополнительные клещи навыков каждого настроенного источника."
+
+msgid "Enable skill caps"
+msgstr "Ограничить уровни навыков"
+
+msgid "Stop the extra experience at each source's configured skill limit."
+msgstr "Остановите дополнительный опыт на настроенном лимите навыков каждого источника."
+
+msgid "Cap multiplier"
+msgstr "Множитель предела"
+
+msgid "Multiplies every source's skill limits."
+msgstr "Умножает ограничения навыков каждого источника."
+
+msgid "Record other work sources"
+msgstr "Запись других источников работы"
+
+msgid "Reload source tables"
+msgstr "Перезагрузка таблиц источников"
+
+msgid "Reload SourceData INI files in filename order, preserving per-key overrides."
+msgstr "Перезагрузите файлы SourceData INI в порядке имени файла, сохраняя перезагрузку ключа."
+
+msgid "Detailed log"
+msgstr "Детальный журнал"
+
+msgid "Strength XP"
+msgstr "Сила XP"
+
+msgid "Strength limit"
+msgstr "Предел прочности"
+
+msgid "Toughness XP"
+msgstr "Жесткость XP"
+
+msgid "Toughness limit"
+msgstr "предел жесткости"
+
+msgid "Dexterity XP"
+msgstr "Декстерит XP"
+
+msgid "Dexterity limit"
+msgstr "Лимит строгости"

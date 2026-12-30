@@ -14,6 +14,7 @@ public sealed class MultiXpMiningMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         string? original = OriginalFolder.Find(context);
         if (original is not null) context.AddTranslations("multi_xp_mining", original);
 
